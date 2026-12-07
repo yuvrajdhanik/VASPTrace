@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+networkx
+streamlit
+plotly
+umap-learn
+requests
+joblib
